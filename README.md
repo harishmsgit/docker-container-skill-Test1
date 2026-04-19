@@ -1,4 +1,4 @@
-<<<<<<< HEAD
+
 # Microservices-Task
 
 ## Overview
